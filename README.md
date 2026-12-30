@@ -2,9 +2,9 @@
   <img src="cover.jpg" alt="AI Video Editor — ffmpeg + yt-dlp" width="100%">
 </p>
 
-<h1 align="center">Day 3 — AI Video Editor</h1>
+<h1 align="center">AI Video Editor</h1>
 <p align="center">
-  <strong>10 Days 10 Skills</strong> · Claude Code Course by <a href="https://bestguy.ai">Guy Aga</a>
+  A Claude Code skill by <a href="https://guyaga.club">Guy Aga</a>
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Tools-ffmpeg%20+%20yt--dlp-E63B2E?style=flat-square" alt="ffmpeg + yt-dlp">
@@ -27,7 +27,7 @@ No video editing software needed. No timeline. No learning curve.
 | "Trim my video from 0:30 to 1:45" | Cuts exactly at those timestamps |
 | "Remove all the silences from my podcast" | Detects and removes dead air automatically |
 | "Make a 15-second reel from this long video" | Finds best moment, crops to 9:16, trims |
-| "Add subtitles to my video" | Transcribes (Day 2) → generates SRT → burns in |
+| "Add subtitles to my video" | Transcribes (ai-video-analyzer) → generates SRT → burns in |
 | "Download this YouTube video as MP3" | Downloads and extracts audio |
 | "Merge all clips in this folder into one video" | Concatenates with transitions |
 | "Make this video 2x speed" | Speed up with pitch-corrected audio |
@@ -39,7 +39,7 @@ No video editing software needed. No timeline. No learning curve.
 | Feature | What It Means |
 |---------|---------------|
 | **No software needed** | ffmpeg runs in terminal — no Premiere, no DaVinci |
-| **Works with Day 2** | Analyze video first, then edit based on insights |
+| **Works with ai-video-analyzer** | Analyze video first, then edit based on insights |
 | **YouTube downloads** | Grab any public video or just the audio |
 | **Batch processing** | Edit 100 files at once with a single command |
 | **Social media presets** | One command for Reels, Shorts, Posts, LinkedIn |
@@ -64,7 +64,7 @@ No video editing software needed. No timeline. No learning curve.
 - [ ] **ffmpeg** installed ([download](https://ffmpeg.org/download.html))
 - [ ] **yt-dlp** installed (for YouTube features)
 
-> **No API key needed!** Unlike Days 1 and 2, this skill uses local tools — no cloud service, no tokens, no cost.
+> **No API key needed!** This skill uses local tools — no cloud service, no tokens, no cost.
 
 ### Check if Already Installed
 
@@ -120,21 +120,21 @@ Just tell Claude Code what you want in plain language:
 ### Basic Editing
 
 ```
-Trim my video at D:/Videos/interview.mp4 — keep only from 2:30 to 8:15
+Trim my video at ~/Videos/interview.mp4 — keep only from 2:30 to 8:15
 ```
 
 ```
-Remove all silences longer than 1 second from D:/Videos/podcast.mp4
+Remove all silences longer than 1 second from ~/Videos/podcast.mp4
 ```
 
 ```
-Speed up D:/Videos/timelapse-raw.mp4 to 4x speed
+Speed up ~/Videos/timelapse-raw.mp4 to 4x speed
 ```
 
 ### Create Shorts / Reels
 
 ```
-Take D:/Videos/webinar-full.mp4 and create a 30-second vertical reel 
+Take ~/Videos/webinar-full.mp4 and create a 30-second vertical reel 
 from the most interesting part (around 15:00-20:00). 
 Add subtitles and crop for Instagram.
 ```
@@ -149,34 +149,34 @@ Download this YouTube video as MP3: https://youtube.com/watch?v=xxxxx
 Download only the segment from 1:30 to 3:00 of this YouTube video: [URL]
 ```
 
-### Subtitles (using Day 2 skill)
+### Subtitles (with the ai-video-analyzer skill)
 
 ```
-Transcribe D:/Videos/talk.mp4 and burn the subtitles into the video 
+Transcribe ~/Videos/talk.mp4 and burn the subtitles into the video 
 with big white text and black outline, social media style
 ```
 
 ### Batch Processing
 
 ```
-I have a folder D:/Clips/ with 20 video files. 
-Resize all of them to 1080x1920 (vertical) and save to D:/Clips/vertical/
+I have a folder ~/Clips/ with 20 video files. 
+Resize all of them to 1080x1920 (vertical) and save to ~/Clips/vertical/
 ```
 
 ```
-Merge all MP4 files in D:/Project/scenes/ into one video with 1-second fade transitions
+Merge all MP4 files in ~/Project/scenes/ into one video with 1-second fade transitions
 ```
 
 ### Extract Audio
 
 ```
-Extract the audio from D:/Videos/interview.mp4 and save as MP3
+Extract the audio from ~/Videos/interview.mp4 and save as MP3
 ```
 
 ### Podcast Auto-Edit
 
 ```
-Auto-edit my podcast at D:/Podcast/episode12.mp4:
+Auto-edit my podcast at ~/Podcast/episode12.mp4:
 - Remove all silences longer than 1.5 seconds
 - Normalize the audio levels
 - Export as both MP4 (video) and MP3 (audio only)
@@ -201,9 +201,9 @@ Auto-edit my podcast at D:/Podcast/episode12.mp4:
 
 | Skill | How They Work Together |
 |-------|----------------------|
-| **Day 1: Image Generation** | Generate thumbnails, intro frames, branded overlays |
-| **Day 2: Video Analyzer** | Analyze first → find best moments → then edit |
-| **Day 2 → Day 3** | Transcribe → SRT → burn subtitles into video |
+| **nano-banano-pro (images)** | Generate thumbnails, intro frames, branded overlays |
+| **ai-video-analyzer** | Analyze first → find best moments → then edit |
+| **ai-video-analyzer → ai-video-editor** | Transcribe → SRT → burn subtitles into video |
 
 ---
 
@@ -225,15 +225,6 @@ Auto-edit my podcast at D:/Podcast/episode12.mp4:
 - [ffmpeg Documentation](https://ffmpeg.org/documentation.html)
 - [yt-dlp GitHub](https://github.com/yt-dlp/yt-dlp)
 - [ffmpeg Filters Guide](https://ffmpeg.org/ffmpeg-filters.html)
-- [Course Page — bestguy.ai](https://bestguy.ai/course/10-days-10-skills)
-- [HTML Skill Guide (Hebrew)](https://bestguy.ai/course/guides/day03-video-editor.html)
-
----
-
-<p align="center">
-  <strong>10 Days 10 Skills</strong> — Claude Code Course<br>
-  <a href="https://bestguy.ai">bestguy.ai</a> · Guy Aga © 2026
-</p>
 
 ---
 
