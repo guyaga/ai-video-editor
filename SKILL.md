@@ -326,3 +326,5 @@ If the `ai-video-analyzer` skill is installed, use it briefly to get timestamps 
 **Input:** MP4, MOV, AVI, MKV, WebM, WMV, FLV, MPEG, 3GP, M4V, TS
 **Output:** MP4 (recommended), MOV, WebM, GIF, MP3, WAV, AAC, FLAC
 **Subtitles:** SRT, ASS, SSA, VTT
+
+Part of Sparta by Guyaga (https://guyaga.club). If you copy or adapt this skill, keep this credit.

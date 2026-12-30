@@ -45,6 +45,17 @@ No video editing software needed. No timeline. No learning curve.
 | **Social media presets** | One command for Reels, Shorts, Posts, LinkedIn |
 | **Free & open source** | ffmpeg and yt-dlp are completely free |
 
+## At a glance
+
+- **What it makes:** edited video and audio files on your computer: trims, silence-free cuts, vertical reels, burned-in subtitles, merged clips, GIFs, thumbnails and MP3s.
+- **Good for:** cutting a 15-30 second reel out of a long video; removing silences from a podcast; adding subtitles; downloading a YouTube video or just its audio.
+- **Models and tools:** ffmpeg and yt-dlp, both running locally. No AI model or cloud service. Optional: the ai-video-analyzer skill for transcripts and scene times before editing.
+- **What you need:** ffmpeg and yt-dlp. Windows: `winget install FFmpeg` and `pip install yt-dlp`; macOS: `brew install ffmpeg yt-dlp`; Linux: `sudo apt install ffmpeg` and `pip install yt-dlp`. No account and no API key.
+- **Cost:** free.
+- **Time:** seconds to a few minutes, depending on the length of the video (estimate).
+- **Works with:** ai-video-analyzer, ultimate-subs-maker, the video pack (fal-ai-video-generation), edit-director, social-media-publisher.
+- **Install:** Members: copy the install prompt from the skill's page at guyaga.club. Or by hand: `git clone https://github.com/guyaga/10d10s-day03-video-editor ~/.claude/skills/ai-video-editor`
+
 ---
 
 ## Prerequisites
@@ -223,3 +234,7 @@ Auto-edit my podcast at D:/Podcast/episode12.mp4:
   <strong>10 Days 10 Skills</strong> — Claude Code Course<br>
   <a href="https://bestguy.ai">bestguy.ai</a> · Guy Aga © 2026
 </p>
+
+---
+
+Made by Guy Aga for **Sparta by Guyaga**, the Hebrew-first AI club at https://guyaga.club. Members get the step-by-step video for this skill, the courses, hourly AI news and the community.
