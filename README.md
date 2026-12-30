@@ -54,7 +54,7 @@ No video editing software needed. No timeline. No learning curve.
 - **Cost:** free.
 - **Time:** seconds to a few minutes, depending on the length of the video (estimate).
 - **Works with:** ai-video-analyzer, ultimate-subs-maker, the video pack (fal-ai-video-generation), edit-director, social-media-publisher.
-- **Install:** Members: copy the install prompt from the skill's page at guyaga.club. Or by hand: `git clone https://github.com/guyaga/10d10s-day03-video-editor ~/.claude/skills/ai-video-editor`
+- **Install:** Members: copy the install prompt from the skill's page at guyaga.club. Or by hand: `git clone https://github.com/guyaga/ai-video-editor ~/.claude/skills/ai-video-editor`
 
 ---
 
@@ -101,14 +101,14 @@ pip install yt-dlp
 Open Claude Code and paste:
 
 ```
-Install the ai-video-editor skill from https://github.com/guyaga/10d10s-day03-video-editor and verify that ffmpeg and yt-dlp are available on my system
+Install the ai-video-editor skill from https://github.com/guyaga/ai-video-editor and verify that ffmpeg and yt-dlp are available on my system
 ```
 
 ### Manual Way
 
 ```bash
 cd ~/.claude/skills/
-git clone https://github.com/guyaga/10d10s-day03-video-editor ai-video-editor
+git clone https://github.com/guyaga/ai-video-editor ai-video-editor
 ```
 
 ---
